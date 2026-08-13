@@ -1,0 +1,4 @@
+{
+  "baseline_v1": {"model": "stub-small", "prompt_template": "Answer concisely: {input}"},
+  "candidate_v2": {"model": "stub-large", "prompt_template": "You are an expert. Answer precisely: {input}"}
+}
